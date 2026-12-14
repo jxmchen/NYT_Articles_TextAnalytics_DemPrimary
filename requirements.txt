@@ -1,0 +1,18 @@
+# Packages used by the notebooks (originally run on Python 3.7 in 2020).
+# Versions are not pinned: the exact 2020 versions were not recorded.
+beautifulsoup4
+bokeh
+gensim
+matplotlib
+mysql-connector-python
+nltk
+numpy
+pandas
+pymongo
+requests
+scikit-learn
+scipy
+seaborn
+textblob
+tqdm
+wordcloud
