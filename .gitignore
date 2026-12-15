@@ -12,3 +12,10 @@ __pycache__/
 *.class
 # Secrets
 .env
+# Downloaded and derived data (NYT content may not be redistributed)
+data/
+# Python tooling
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
